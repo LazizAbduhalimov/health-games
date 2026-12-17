@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Человек и его здоровье</title>
+<meta name="claude:search" content="Набор детских интерактивных мини-игр для начальной школы на тему «Человек и его здоровье». Ребёнок сортирует полезную и вредную еду, собирает режим дня, находит органы чувств и органы тела, чистит зубы от микробов, отвечает на викторину и делает зарядку. Яркие крупные карточки, звёзды за победу, весёлые звуки. Обучающая игра, окружающий мир, ЗОЖ для 1–4 класса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="core.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <button id="home" class="ic" aria-label="В меню" hidden>⬅</button>
+    <h1 id="ttl">Человек и его здоровье</h1>
+    <div id="stars-total" aria-label="Собрано звёзд">⭐ <b id="st-n">0</b></div>
+    <button id="mute" class="ic" aria-label="Звук">🔊</button>
+  </header>
+
+  <main id="menu">
+    <section id="hero">
+      <img id="doc" src="img/doc_wave.webp" alt="Доктор Витаминка машет рукой" width="266" height="560">
+      <div id="hello">
+        <p class="bubble">Привет! Я — Доктор&nbsp;Витаминка. Выбирай игру и узнай, как быть здоровым!</p>
+      </div>
+    </section>
+    <div id="cards"></div>
+    <p id="foot">Для учеников 1–4 классов · Окружающий мир</p>
+  </main>
+
+  <section id="game" hidden>
+    <div id="task"><span id="task-t"></span><div id="prog"><i></i></div></div>
+    <div id="stage"></div>
+  </section>
+
+  <div id="toast" aria-live="polite"><img id="toast-doc" src="img/doc_thumb.webp" alt=""><span id="toast-t"></span></div>
+  <div id="win" hidden>
+    <div class="card">
+      <img id="win-doc" src="img/doc_thumb.webp" alt="" width="242" height="560">
+      <div id="win-stars"></div>
+      <h2 id="win-t">Молодец!</h2>
+      <p id="win-m"></p>
+      <div class="row">
+        <button id="again" class="btn">🔁 Ещё раз</button>
+        <button id="tomenu" class="btn alt">🏠 В меню</button>
+      </div>
+    </div>
+  </div>
+  <canvas id="confetti"></canvas>
+</div>
+
+<script src="core.js"></script>
+<script src="games/body.js"></script>
+<script src="games/words.js"></script>
+<script src="games/right.js"></script>
+<script src="games/day.js"></script>
+<script src="games/personal.js"></script>
+<script src="games/riddles.js"></script>
+<script src="games/germs.js"></script>
+<script src="games/food.js"></script>
+<script src="games/senses.js"></script>
+<script src="games/quiz.js"></script>
+<script src="games/exercise.js"></script>
+<script>HG.boot()</script>
+</body>
+</html>
